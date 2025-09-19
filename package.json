@@ -1,0 +1,14 @@
+{
+  "name": "c2c-marketplace",
+  "version": "1.0.0",
+  "description": "Modern C2C Marketplace Platform",
+  "private": true,
+  "scripts": {
+    "dev": "cd frontend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd admin-backend && npm run dev"
+  },
+  "dependencies": {
+    "@json2csv/plainjs": "^7.0.6"
+  }
+}
